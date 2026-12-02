@@ -138,6 +138,13 @@
   .how p { margin: 0 0 8px; color: var(--text-secondary); font-size: 13px; }
   .how b { color: var(--text-primary); font-weight: 600; }
   footer { margin-top: 18px; color: var(--text-muted); font-size: 12px; }
+  .sgrid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 22px; align-items: start; }
+  .sgrid .wide2 { grid-column: 1 / -1; }
+  h2.sec { font-size: 17px; margin: 6px 0 12px; font-weight: 650; }
+  .chart .csub { color: var(--text-muted); font-size: 12px; margin: 4px 0 6px; max-width: 900px; }
+  .tile .ts { color: var(--text-muted); font: 11.5px var(--mono); margin-top: 4px; }
+  .studies-intro { color: var(--text-secondary); max-width: 980px; margin: 0 0 16px; font-size: 13px; }
+  @media (max-width: 1100px) { .sgrid { grid-template-columns: 1fr; } }
   @media (max-width: 1100px) { .main, .lower { grid-template-columns: 1fr; } .scen-row { grid-template-columns: 1fr; } }
 </style>
 </head>
@@ -153,6 +160,7 @@
     <div class="seg" role="group" aria-label="View mode">
       <button id="m-single" aria-pressed="true">Single run</button>
       <button id="m-compare" aria-pressed="false">Compare</button>
+      <button id="m-studies" aria-pressed="false" hidden>Studies</button>
     </div>
   </header>
 
@@ -178,7 +186,14 @@
     <div class="side" id="side"></div>
   </div>
 
-  <div class="lower">
+  <section id="studiesWrap" hidden>
+    <p class="studies-intro">Hundreds of metrics-only runs (no videos). The sensitivity analysis varies 16 parameters at once to find which ones
+      decide the outcome. The virtual trial simulates each patient twice, untreated and with anti-PD-1, from the same random seed, so
+      the two arms are identical until treatment starts. Code: <code>studies/</code>.</p>
+    <div id="studies"></div>
+  </section>
+
+  <div class="lower" id="lowerwrap">
     <div class="card">
       <h2>What differs between scenarios</h2>
       <table id="ptable"></table>
@@ -198,6 +213,7 @@
 </div>
 
 <script src="data.js"></script>
+<script src="studies.js" onerror="window.ABM_STUDIES = null"></script>
 <script>
 (() => {
   const D = window.ABM_DATA;
@@ -497,14 +513,24 @@
   function build() { renderGroups(); renderScenarios(); renderCmpBar(); renderScreens(); renderLegend(); renderSide(); }
   const setMode = m => {
     st.mode = m;
-    document.getElementById("m-single").setAttribute("aria-pressed", m === "single");
-    document.getElementById("m-compare").setAttribute("aria-pressed", m === "compare");
+    ["single", "compare", "studies"].forEach(k => document.getElementById("m-" + k).setAttribute("aria-pressed", m === k));
+    const sv = m === "studies";
+    ["mainwrap", "lowerwrap", "scenarios"].forEach(id => document.getElementById(id).hidden = sv);
+    document.querySelector(".grouprow").hidden = sv;
+    document.getElementById("studiesWrap").hidden = !sv;
+    if (sv) { document.getElementById("cmpbar").hidden = true; videos.forEach(v => v.pause()); setPlaying(false); return; }
     build();
   };
+  if (window.ABM_STUDIES) {
+    const b = document.getElementById("m-studies");
+    b.hidden = false;
+    b.onclick = () => setMode("studies");
+  }
   document.getElementById("m-single").onclick = () => setMode("single");
   document.getElementById("m-compare").onclick = () => setMode("compare");
   renderParams(); build(); tick();
 })();
 </script>
+<script src="studies-view.js"></script>
 </body>
 </html>

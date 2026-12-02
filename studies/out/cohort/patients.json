@@ -1,0 +1,2005 @@
+{
+ "treat_day": 14,
+ "patients": [
+  {
+   "inflammation": 0.6251,
+   "init.antigen0": 0.7354397432001093,
+   "params.chemo_secrete": 1.066975994174792,
+   "params.supp_secrete": 0.241043141688734,
+   "params.t_prime": 199.90357088431858,
+   "init.pdl1_0": 0.624132067237757,
+   "params.T_div": 15.036857131959023,
+   "params.mu": 0.0055162401082226595
+  },
+  {
+   "inflammation": 0.7971,
+   "init.antigen0": 0.7575988259563857,
+   "params.chemo_secrete": 2.1747865632937495,
+   "params.supp_secrete": 0.11061745286459006,
+   "params.t_prime": 181.47252724067536,
+   "init.pdl1_0": 0.36704578352958794,
+   "params.T_div": 18.531837812705675,
+   "params.mu": 0.0031612432605745097
+  },
+  {
+   "inflammation": 0.9955,
+   "init.antigen0": 0.9024576475309338,
+   "params.chemo_secrete": 1.4604969561422907,
+   "params.supp_secrete": 0.12289720232470919,
+   "params.t_prime": 188.21471800087443,
+   "init.pdl1_0": 0.19612722031470675,
+   "params.T_div": 19.287777229911214,
+   "params.mu": 0.0010956796293190233
+  },
+  {
+   "inflammation": 0.0357,
+   "init.antigen0": 0.30496641410141695,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 237.95483013863264,
+   "init.pdl1_0": 0.40847058795970836,
+   "params.T_div": 18.47811404775453,
+   "params.mu": 0.001673124457500679
+  },
+  {
+   "inflammation": 0.0118,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.4831497019627267,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.10224054523124558,
+   "params.T_div": 20.810334108612217,
+   "params.mu": 0.0013787713665803516
+  },
+  {
+   "inflammation": 0.2676,
+   "init.antigen0": 0.48470980193328483,
+   "params.chemo_secrete": 0.49779780100581444,
+   "params.supp_secrete": 0.583605274385849,
+   "params.t_prime": 219.91053558333576,
+   "init.pdl1_0": 0.5450625684171143,
+   "params.T_div": 15.64046923544132,
+   "params.mu": 0.003081070009061637
+  },
+  {
+   "inflammation": 0.5078,
+   "init.antigen0": 0.5675085901697734,
+   "params.chemo_secrete": 1.8609730613514353,
+   "params.supp_secrete": 0.1815784423474583,
+   "params.t_prime": 216.3927191291112,
+   "init.pdl1_0": 0.3325790806664372,
+   "params.T_div": 17.261254423807447,
+   "params.mu": 0.001366607725156918
+  },
+  {
+   "inflammation": 0.8163,
+   "init.antigen0": 0.8241343287678311,
+   "params.chemo_secrete": 2.437411965893818,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 188.5208088358876,
+   "init.pdl1_0": 0.4827979484729993,
+   "params.T_div": 19.735151706689518,
+   "params.mu": 0.0013682805396868843
+  },
+  {
+   "inflammation": 0.4403,
+   "init.antigen0": 0.5297218480133112,
+   "params.chemo_secrete": 0.693998277730133,
+   "params.supp_secrete": 0.2010586616200911,
+   "params.t_prime": 195.92903268194587,
+   "init.pdl1_0": 0.22900242241352803,
+   "params.T_div": 19.702356138278994,
+   "params.mu": 0.0018676967689658334
+  },
+  {
+   "inflammation": 0.8741,
+   "init.antigen0": 0.8229910051643221,
+   "params.chemo_secrete": 2.115821417791414,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 169.62089199107152,
+   "init.pdl1_0": 0.6423500729175561,
+   "params.T_div": 18.98803403501494,
+   "params.mu": 0.001353204482586463
+  },
+  {
+   "inflammation": 0.1925,
+   "init.antigen0": 0.38336883982856146,
+   "params.chemo_secrete": 0.3601505447440215,
+   "params.supp_secrete": 0.41112569127492526,
+   "params.t_prime": 227.44694916921378,
+   "init.pdl1_0": 0.48494302313348847,
+   "params.T_div": 18.987859921316655,
+   "params.mu": 0.0021868640086573133
+  },
+  {
+   "inflammation": 0.411,
+   "init.antigen0": 0.6808183915806811,
+   "params.chemo_secrete": 0.8854323225165456,
+   "params.supp_secrete": 0.289325276256571,
+   "params.t_prime": 203.19270463339933,
+   "init.pdl1_0": 0.4285811195282412,
+   "params.T_div": 17.255143168461576,
+   "params.mu": 0.004769952036676512
+  },
+  {
+   "inflammation": 0.0252,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.30286674505923783,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.49465643802310866,
+   "params.T_div": 17.997541724726368,
+   "params.mu": 0.0029715596136671955
+  },
+  {
+   "inflammation": 0.8728,
+   "init.antigen0": 0.7862329753794253,
+   "params.chemo_secrete": 1.7332336231898524,
+   "params.supp_secrete": 0.0986009072709378,
+   "params.t_prime": 171.8331934360828,
+   "init.pdl1_0": 0.4114590918975941,
+   "params.T_div": 20.356731682949658,
+   "params.mu": 0.006623243696742347
+  },
+  {
+   "inflammation": 0.1511,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.353301870745138,
+   "params.supp_secrete": 0.49866637319084434,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.1820584309255489,
+   "params.T_div": 17.932325556392296,
+   "params.mu": 0.005448159098801377
+  },
+  {
+   "inflammation": 0.0143,
+   "init.antigen0": 0.31798365565747927,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.23585408961828644,
+   "params.T_div": 16.38964803594871,
+   "params.mu": 0.002127826988713545
+  },
+  {
+   "inflammation": 0.1794,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.5176668193309784,
+   "params.supp_secrete": 0.6245480681706111,
+   "params.t_prime": 218.66966230426686,
+   "init.pdl1_0": 0.2629147718852712,
+   "params.T_div": 21.664276434952654,
+   "params.mu": 0.0025200190310825147
+  },
+  {
+   "inflammation": 0.9804,
+   "init.antigen0": 0.9308406097373629,
+   "params.chemo_secrete": 2.5800186299791728,
+   "params.supp_secrete": 0.08793214855604738,
+   "params.t_prime": 179.943223022608,
+   "init.pdl1_0": 0.44839171831169355,
+   "params.T_div": 17.986546526853807,
+   "params.mu": 0.0062098722015511455
+  },
+  {
+   "inflammation": 0.4116,
+   "init.antigen0": 0.5065278702167582,
+   "params.chemo_secrete": 0.43186326167293176,
+   "params.supp_secrete": 0.19041389609094647,
+   "params.t_prime": 212.02562299732898,
+   "init.pdl1_0": 0.6705629173491098,
+   "params.T_div": 16.756994726653307,
+   "params.mu": 0.0053447313807333755
+  },
+  {
+   "inflammation": 0.6765,
+   "init.antigen0": 0.6850837525750529,
+   "params.chemo_secrete": 1.3466769843482242,
+   "params.supp_secrete": 0.18234018022866091,
+   "params.t_prime": 194.5332281322727,
+   "init.pdl1_0": 0.22174705132810973,
+   "params.T_div": 15.354928386905893,
+   "params.mu": 0.0015569521266354989
+  },
+  {
+   "inflammation": 0.9155,
+   "init.antigen0": 0.7922777138372498,
+   "params.chemo_secrete": 2.757385295450178,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 189.79002587387566,
+   "init.pdl1_0": 0.4955650039654379,
+   "params.T_div": 17.146616436222104,
+   "params.mu": 0.0073822087516360975
+  },
+  {
+   "inflammation": 0.4658,
+   "init.antigen0": 0.6005102407306337,
+   "params.chemo_secrete": 0.8170161530311243,
+   "params.supp_secrete": 0.325518364914266,
+   "params.t_prime": 201.54784851523232,
+   "init.pdl1_0": 0.3469100940987849,
+   "params.T_div": 20.34821061906928,
+   "params.mu": 0.005447768374537447
+  },
+  {
+   "inflammation": 0.73,
+   "init.antigen0": 0.9047073677430943,
+   "params.chemo_secrete": 1.2695272665751296,
+   "params.supp_secrete": 0.13068552959169707,
+   "params.t_prime": 187.80571076733895,
+   "init.pdl1_0": 0.4139824917851064,
+   "params.T_div": 21.409448045705126,
+   "params.mu": 0.0011018720551809055
+  },
+  {
+   "inflammation": 0.0303,
+   "init.antigen0": 0.3049219863588403,
+   "params.chemo_secrete": 0.27178426738908495,
+   "params.supp_secrete": 0.4470166172106371,
+   "params.t_prime": 230.46968543088676,
+   "init.pdl1_0": 0.44023349103123743,
+   "params.T_div": 15.272900887231318,
+   "params.mu": 0.0034132914422157117
+  },
+  {
+   "inflammation": 0.166,
+   "init.antigen0": 0.5021358450672264,
+   "params.chemo_secrete": 0.35835927710958354,
+   "params.supp_secrete": 0.4093976595596,
+   "params.t_prime": 219.607611998638,
+   "init.pdl1_0": 0.4230378279263468,
+   "params.T_div": 20.681111819227255,
+   "params.mu": 0.003928771452929539
+  },
+  {
+   "inflammation": 0.6108,
+   "init.antigen0": 0.5754451874659354,
+   "params.chemo_secrete": 1.572331481793976,
+   "params.supp_secrete": 0.15847935032074367,
+   "params.t_prime": 186.5908570097615,
+   "init.pdl1_0": 0.6760425502157056,
+   "params.T_div": 20.978063499392917,
+   "params.mu": 0.0011112080361471276
+  },
+  {
+   "inflammation": 0.3387,
+   "init.antigen0": 0.5997757374548871,
+   "params.chemo_secrete": 0.3972905773384366,
+   "params.supp_secrete": 0.33715562571904406,
+   "params.t_prime": 206.5474172449682,
+   "init.pdl1_0": 0.2882328832013463,
+   "params.T_div": 21.03966464443114,
+   "params.mu": 0.005246592491087872
+  },
+  {
+   "inflammation": 0.1291,
+   "init.antigen0": 0.35997386249857366,
+   "params.chemo_secrete": 0.3495756327508671,
+   "params.supp_secrete": 0.6999079942284129,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.48324997961326177,
+   "params.T_div": 19.2653398024482,
+   "params.mu": 0.001221570419735095
+  },
+  {
+   "inflammation": 0.6612,
+   "init.antigen0": 0.7237880833885548,
+   "params.chemo_secrete": 1.5041568621633883,
+   "params.supp_secrete": 0.23016481238552142,
+   "params.t_prime": 199.50124975875957,
+   "init.pdl1_0": 0.5332283997559323,
+   "params.T_div": 21.07091371300649,
+   "params.mu": 0.006403422819385836
+  },
+  {
+   "inflammation": 0.1615,
+   "init.antigen0": 0.43969947567552625,
+   "params.chemo_secrete": 0.42387696526973945,
+   "params.supp_secrete": 0.25514933080578156,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.6668827178841045,
+   "params.T_div": 17.655237369767974,
+   "params.mu": 0.001691524005109405
+  },
+  {
+   "inflammation": 0.4565,
+   "init.antigen0": 0.5518626357345613,
+   "params.chemo_secrete": 1.025424702863769,
+   "params.supp_secrete": 0.26712601801053665,
+   "params.t_prime": 206.25588920230373,
+   "init.pdl1_0": 0.4974677329685523,
+   "params.T_div": 20.813867725842286,
+   "params.mu": 0.002189439134806843
+  },
+  {
+   "inflammation": 0.3717,
+   "init.antigen0": 0.474143495632109,
+   "params.chemo_secrete": 0.3022694604939709,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 218.96112117778284,
+   "init.pdl1_0": 0.14891887618154404,
+   "params.T_div": 20.26912495456904,
+   "params.mu": 0.0033337911402418425
+  },
+  {
+   "inflammation": 0.2997,
+   "init.antigen0": 0.6050358073282016,
+   "params.chemo_secrete": 0.5583161238766582,
+   "params.supp_secrete": 0.3597506998676647,
+   "params.t_prime": 218.99942847133494,
+   "init.pdl1_0": 0.17841054748436602,
+   "params.T_div": 15.568836177811933,
+   "params.mu": 0.00658497104239117
+  },
+  {
+   "inflammation": 0.2692,
+   "init.antigen0": 0.37332912992267775,
+   "params.chemo_secrete": 0.5905276763230961,
+   "params.supp_secrete": 0.4876999152818487,
+   "params.t_prime": 208.8008771237907,
+   "init.pdl1_0": 0.3608880474259534,
+   "params.T_div": 21.187457253055026,
+   "params.mu": 0.0021827124023431456
+  },
+  {
+   "inflammation": 0.7109,
+   "init.antigen0": 0.9299652448537534,
+   "params.chemo_secrete": 2.5206734571828417,
+   "params.supp_secrete": 0.1741593670452182,
+   "params.t_prime": 180.48193958175273,
+   "init.pdl1_0": 0.5045205942611267,
+   "params.T_div": 17.595129563783768,
+   "params.mu": 0.0011428499520171667
+  },
+  {
+   "inflammation": 0.5188,
+   "init.antigen0": 0.6453182441029583,
+   "params.chemo_secrete": 0.6073962533428459,
+   "params.supp_secrete": 0.24800801296465164,
+   "params.t_prime": 204.57330579218757,
+   "init.pdl1_0": 0.5489989377387515,
+   "params.T_div": 21.276107115314257,
+   "params.mu": 0.0012988407489668487
+  },
+  {
+   "inflammation": 0.1843,
+   "init.antigen0": 0.36563896521126715,
+   "params.chemo_secrete": 0.34179136328745197,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 209.78620153374922,
+   "init.pdl1_0": 0.6635079752145286,
+   "params.T_div": 20.901175467891104,
+   "params.mu": 0.005032751719411756
+  },
+  {
+   "inflammation": 0.395,
+   "init.antigen0": 0.5777726614544609,
+   "params.chemo_secrete": 0.6073558509858104,
+   "params.supp_secrete": 0.31750878368652824,
+   "params.t_prime": 210.97213749862865,
+   "init.pdl1_0": 0.5327771281808314,
+   "params.T_div": 18.113593170987453,
+   "params.mu": 0.0021954869915125257
+  },
+  {
+   "inflammation": 0.4198,
+   "init.antigen0": 0.510938753517825,
+   "params.chemo_secrete": 1.2894078359734376,
+   "params.supp_secrete": 0.23882232013538326,
+   "params.t_prime": 209.04694683960915,
+   "init.pdl1_0": 0.42881726095962336,
+   "params.T_div": 20.051481529637634,
+   "params.mu": 0.00221051512886446
+  },
+  {
+   "inflammation": 0.8306,
+   "init.antigen0": 0.8016440561511393,
+   "params.chemo_secrete": 1.8095327829402932,
+   "params.supp_secrete": 0.1241252846215553,
+   "params.t_prime": 179.01025233995637,
+   "init.pdl1_0": 0.6957693152491636,
+   "params.T_div": 16.035917041334454,
+   "params.mu": 0.00440159689845238
+  },
+  {
+   "inflammation": 0.8253,
+   "init.antigen0": 0.7613268392299523,
+   "params.chemo_secrete": 2.410039986930422,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 183.96355480023865,
+   "init.pdl1_0": 0.44497176029741137,
+   "params.T_div": 18.123911254027444,
+   "params.mu": 0.004760709421170355
+  },
+  {
+   "inflammation": 0.1906,
+   "init.antigen0": 0.4688018543348282,
+   "params.chemo_secrete": 0.8508478114154101,
+   "params.supp_secrete": 0.5035737859805669,
+   "params.t_prime": 228.4709410501142,
+   "init.pdl1_0": 0.3840415526542992,
+   "params.T_div": 15.227908286516351,
+   "params.mu": 0.0019204336484516089
+  },
+  {
+   "inflammation": 0.3122,
+   "init.antigen0": 0.6277174972185383,
+   "params.chemo_secrete": 0.3875442543836171,
+   "params.supp_secrete": 0.25013651786464836,
+   "params.t_prime": 201.0563250185436,
+   "init.pdl1_0": 0.6332195840249996,
+   "params.T_div": 21.41426754481382,
+   "params.mu": 0.0016698593484502152
+  },
+  {
+   "inflammation": 0.3941,
+   "init.antigen0": 0.49835360036942167,
+   "params.chemo_secrete": 0.4019751134416471,
+   "params.supp_secrete": 0.2937309740399676,
+   "params.t_prime": 195.6493041818846,
+   "init.pdl1_0": 0.20578262282087628,
+   "params.T_div": 21.023329763203346,
+   "params.mu": 0.002737252087384006
+  },
+  {
+   "inflammation": 0.1837,
+   "init.antigen0": 0.4479034267064579,
+   "params.chemo_secrete": 0.36555621093826246,
+   "params.supp_secrete": 0.4382735305432008,
+   "params.t_prime": 223.56856120365123,
+   "init.pdl1_0": 0.40969671250656636,
+   "params.T_div": 19.39973513524406,
+   "params.mu": 0.003049608908214001
+  },
+  {
+   "inflammation": 0.3956,
+   "init.antigen0": 0.6062359540786053,
+   "params.chemo_secrete": 1.341901534015845,
+   "params.supp_secrete": 0.24478758415093355,
+   "params.t_prime": 210.9137503735548,
+   "init.pdl1_0": 0.16791498446922562,
+   "params.T_div": 21.85717711313822,
+   "params.mu": 0.0070850297379356775
+  },
+  {
+   "inflammation": 0.2307,
+   "init.antigen0": 0.5332609956114212,
+   "params.chemo_secrete": 0.5770255594325617,
+   "params.supp_secrete": 0.4456503565301309,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.648973541643304,
+   "params.T_div": 15.283702019263435,
+   "params.mu": 0.0019265938202401138
+  },
+  {
+   "inflammation": 0.6,
+   "init.antigen0": 0.7111342765783017,
+   "params.chemo_secrete": 0.8303644702090657,
+   "params.supp_secrete": 0.27881580438303194,
+   "params.t_prime": 197.40763994276497,
+   "init.pdl1_0": 0.5565757129946727,
+   "params.T_div": 20.80286328693219,
+   "params.mu": 0.004867595612511705
+  },
+  {
+   "inflammation": 0.7077,
+   "init.antigen0": 0.8684489634259656,
+   "params.chemo_secrete": 2.156343223582051,
+   "params.supp_secrete": 0.1059601844367436,
+   "params.t_prime": 194.16384920698772,
+   "init.pdl1_0": 0.200584433739245,
+   "params.T_div": 20.29567485409052,
+   "params.mu": 0.0014117766716123137
+  },
+  {
+   "inflammation": 0.9195,
+   "init.antigen0": 0.7709240643671502,
+   "params.chemo_secrete": 1.4337417332357296,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 175.86452105289305,
+   "init.pdl1_0": 0.40867980261714787,
+   "params.T_div": 15.640878512513652,
+   "params.mu": 0.007445058202432864
+  },
+  {
+   "inflammation": 0.5754,
+   "init.antigen0": 0.691089587415403,
+   "params.chemo_secrete": 1.2087772148643674,
+   "params.supp_secrete": 0.22718007134751847,
+   "params.t_prime": 187.45778783642595,
+   "init.pdl1_0": 0.4862088818756112,
+   "params.T_div": 21.653939704349224,
+   "params.mu": 0.0024630979733281638
+  },
+  {
+   "inflammation": 0.4151,
+   "init.antigen0": 0.6150310488393484,
+   "params.chemo_secrete": 0.3455261893270832,
+   "params.supp_secrete": 0.18350504828770636,
+   "params.t_prime": 203.65494084555286,
+   "init.pdl1_0": 0.2254224447184638,
+   "params.T_div": 18.861899815570183,
+   "params.mu": 0.004950297073108472
+  },
+  {
+   "inflammation": 0.0653,
+   "init.antigen0": 0.5898053513354694,
+   "params.chemo_secrete": 0.2754384987344761,
+   "params.supp_secrete": 0.3624519764825965,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.3454425137688273,
+   "params.T_div": 20.043112556074032,
+   "params.mu": 0.002968834373432543
+  },
+  {
+   "inflammation": 0.7308,
+   "init.antigen0": 0.6530067339416077,
+   "params.chemo_secrete": 2.2920683578208485,
+   "params.supp_secrete": 0.12852287205444424,
+   "params.t_prime": 198.653552406555,
+   "init.pdl1_0": 0.12376334685317912,
+   "params.T_div": 18.169737501394852,
+   "params.mu": 0.0037146305660957146
+  },
+  {
+   "inflammation": 0.5507,
+   "init.antigen0": 0.5773249479959212,
+   "params.chemo_secrete": 0.8769806061782076,
+   "params.supp_secrete": 0.29606750049463365,
+   "params.t_prime": 214.27310649323113,
+   "init.pdl1_0": 0.6272145308485921,
+   "params.T_div": 16.384894754177804,
+   "params.mu": 0.0025719672209635674
+  },
+  {
+   "inflammation": 0.7503,
+   "init.antigen0": 0.7243157444623558,
+   "params.chemo_secrete": 1.1206190127921278,
+   "params.supp_secrete": 0.104166958487607,
+   "params.t_prime": 191.57557712095655,
+   "init.pdl1_0": 0.4722312602436587,
+   "params.T_div": 20.73241648503255,
+   "params.mu": 0.00409616805927118
+  },
+  {
+   "inflammation": 0.6418,
+   "init.antigen0": 0.6436713119699754,
+   "params.chemo_secrete": 1.5336290555034067,
+   "params.supp_secrete": 0.18297416532309937,
+   "params.t_prime": 187.2736833253614,
+   "init.pdl1_0": 0.32825809366855013,
+   "params.T_div": 18.266348080236114,
+   "params.mu": 0.004811114951465998
+  },
+  {
+   "inflammation": 0.5037,
+   "init.antigen0": 0.7208264070106618,
+   "params.chemo_secrete": 0.6234069265950328,
+   "params.supp_secrete": 0.23779766052598714,
+   "params.t_prime": 222.3330727964511,
+   "init.pdl1_0": 0.5711442416192272,
+   "params.T_div": 18.1310217663964,
+   "params.mu": 0.004403567618454609
+  },
+  {
+   "inflammation": 0.0344,
+   "init.antigen0": 0.3305857398538453,
+   "params.chemo_secrete": 0.41118560188324865,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.49884333133212855,
+   "params.T_div": 19.74370142381979,
+   "params.mu": 0.0033654391065752846
+  },
+  {
+   "inflammation": 0.4206,
+   "init.antigen0": 0.5030613650265844,
+   "params.chemo_secrete": 0.883688308484729,
+   "params.supp_secrete": 0.35943219259292364,
+   "params.t_prime": 205.04066458725327,
+   "init.pdl1_0": 0.6994352532878895,
+   "params.T_div": 17.4678635931507,
+   "params.mu": 0.002535267270161309
+  },
+  {
+   "inflammation": 0.3716,
+   "init.antigen0": 0.7230251882110879,
+   "params.chemo_secrete": 0.5586642422237624,
+   "params.supp_secrete": 0.28877115014457827,
+   "params.t_prime": 213.57815010148803,
+   "init.pdl1_0": 0.2601406852251597,
+   "params.T_div": 21.190790230459797,
+   "params.mu": 0.002792389161293768
+  },
+  {
+   "inflammation": 0.6855,
+   "init.antigen0": 0.5937491902822295,
+   "params.chemo_secrete": 0.9417811065512482,
+   "params.supp_secrete": 0.24429172382968414,
+   "params.t_prime": 182.57384724068774,
+   "init.pdl1_0": 0.596829350378073,
+   "params.T_div": 20.79305473511589,
+   "params.mu": 0.0026777402836488775
+  },
+  {
+   "inflammation": 0.7679,
+   "init.antigen0": 0.9347765338589831,
+   "params.chemo_secrete": 0.5891567670928644,
+   "params.supp_secrete": 0.1115082440451585,
+   "params.t_prime": 196.32858597159162,
+   "init.pdl1_0": 0.28993691492804063,
+   "params.T_div": 19.945701399263648,
+   "params.mu": 0.00496413360441283
+  },
+  {
+   "inflammation": 0.0567,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.4824742170198539,
+   "params.supp_secrete": 0.4739469800855311,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.5097479532673295,
+   "params.T_div": 16.723145617418208,
+   "params.mu": 0.0038107421336492464
+  },
+  {
+   "inflammation": 0.3766,
+   "init.antigen0": 0.5366093310050154,
+   "params.chemo_secrete": 0.61546191505437,
+   "params.supp_secrete": 0.4454814852506994,
+   "params.t_prime": 213.59893730908837,
+   "init.pdl1_0": 0.47860790945847675,
+   "params.T_div": 16.422174891026437,
+   "params.mu": 0.007392965729227976
+  },
+  {
+   "inflammation": 0.2891,
+   "init.antigen0": 0.41322491899353275,
+   "params.chemo_secrete": 0.5005566934813899,
+   "params.supp_secrete": 0.4556016249862284,
+   "params.t_prime": 227.20034375653782,
+   "init.pdl1_0": 0.563101786790029,
+   "params.T_div": 19.96696855679394,
+   "params.mu": 0.0015018256728545941
+  },
+  {
+   "inflammation": 0.1369,
+   "init.antigen0": 0.41338154656551157,
+   "params.chemo_secrete": 0.3281712501499951,
+   "params.supp_secrete": 0.6589751186995026,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.493830259556162,
+   "params.T_div": 19.34634746428494,
+   "params.mu": 0.004935079680148124
+  },
+  {
+   "inflammation": 0.7503,
+   "init.antigen0": 0.6548429530779596,
+   "params.chemo_secrete": 1.6537507205016657,
+   "params.supp_secrete": 0.212861210659842,
+   "params.t_prime": 192.63936452171492,
+   "init.pdl1_0": 0.18503366225435147,
+   "params.T_div": 18.08932536530412,
+   "params.mu": 0.003782840027735802
+  },
+  {
+   "inflammation": 0.1357,
+   "init.antigen0": 0.3728070693803562,
+   "params.chemo_secrete": 0.29902897407917384,
+   "params.supp_secrete": 0.588904037558775,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.11547477555727692,
+   "params.T_div": 16.28617382796814,
+   "params.mu": 0.0014094609602003936
+  },
+  {
+   "inflammation": 0.4743,
+   "init.antigen0": 0.6312962324784345,
+   "params.chemo_secrete": 0.8570997592338877,
+   "params.supp_secrete": 0.26197592325543834,
+   "params.t_prime": 210.59035427827183,
+   "init.pdl1_0": 0.21044033288614633,
+   "params.T_div": 19.319901831482746,
+   "params.mu": 0.0023277511106161858
+  },
+  {
+   "inflammation": 0.4176,
+   "init.antigen0": 0.5990663085255054,
+   "params.chemo_secrete": 0.8140496231630769,
+   "params.supp_secrete": 0.350009953678714,
+   "params.t_prime": 212.73528764466568,
+   "init.pdl1_0": 0.5009931777026222,
+   "params.T_div": 15.34613124498124,
+   "params.mu": 0.0039721650913163405
+  },
+  {
+   "inflammation": 0.6003,
+   "init.antigen0": 0.7426699872377187,
+   "params.chemo_secrete": 1.7184410674145303,
+   "params.supp_secrete": 0.1370559477061819,
+   "params.t_prime": 194.249083943085,
+   "init.pdl1_0": 0.1686142842486516,
+   "params.T_div": 17.206413010120404,
+   "params.mu": 0.001069793665838632
+  },
+  {
+   "inflammation": 0.8309,
+   "init.antigen0": 0.8768934099981986,
+   "params.chemo_secrete": 1.1301447876191717,
+   "params.supp_secrete": 0.17600608959150557,
+   "params.t_prime": 187.0293567298565,
+   "init.pdl1_0": 0.5070433200976675,
+   "params.T_div": 18.99103904369053,
+   "params.mu": 0.007246421545637689
+  },
+  {
+   "inflammation": 0.6079,
+   "init.antigen0": 0.8505277005324559,
+   "params.chemo_secrete": 1.089436412483421,
+   "params.supp_secrete": 0.2025886356210047,
+   "params.t_prime": 209.8513943797161,
+   "init.pdl1_0": 0.5163526457167201,
+   "params.T_div": 17.947357988728424,
+   "params.mu": 0.005874407192151177
+  },
+  {
+   "inflammation": 0.7555,
+   "init.antigen0": 0.8880851239151772,
+   "params.chemo_secrete": 1.2253519352244506,
+   "params.supp_secrete": 0.13845544936601967,
+   "params.t_prime": 177.70469682303448,
+   "init.pdl1_0": 0.2823508174071631,
+   "params.T_div": 18.132610069544192,
+   "params.mu": 0.006887544499965253
+  },
+  {
+   "inflammation": 0.2784,
+   "init.antigen0": 0.5162853789973122,
+   "params.chemo_secrete": 0.34364188499850834,
+   "params.supp_secrete": 0.6523545893898404,
+   "params.t_prime": 213.6826561189806,
+   "init.pdl1_0": 0.10196604514818708,
+   "params.T_div": 20.508771534459697,
+   "params.mu": 0.0016660452137871582
+  },
+  {
+   "inflammation": 0.1425,
+   "init.antigen0": 0.33412606515680565,
+   "params.chemo_secrete": 0.2581105454818792,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 233.35805879217963,
+   "init.pdl1_0": 0.6635318988597743,
+   "params.T_div": 16.87976582564587,
+   "params.mu": 0.0043085954180747885
+  },
+  {
+   "inflammation": 0.1296,
+   "init.antigen0": 0.4579976181412796,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.5503703166553325,
+   "params.t_prime": 224.80560465213077,
+   "init.pdl1_0": 0.4300471273584062,
+   "params.T_div": 20.926351297892975,
+   "params.mu": 0.0011918441002766104
+  },
+  {
+   "inflammation": 0.2743,
+   "init.antigen0": 0.5077094372001056,
+   "params.chemo_secrete": 0.6626757296410852,
+   "params.supp_secrete": 0.4602074972311131,
+   "params.t_prime": 220.68755727726744,
+   "init.pdl1_0": 0.37282619225340174,
+   "params.T_div": 21.036493859938133,
+   "params.mu": 0.0018388702757182584
+  },
+  {
+   "inflammation": 0.7577,
+   "init.antigen0": 0.8118767109433076,
+   "params.chemo_secrete": 2.7108326051845926,
+   "params.supp_secrete": 0.1366447707118059,
+   "params.t_prime": 169.5743189791445,
+   "init.pdl1_0": 0.5190556580435325,
+   "params.T_div": 17.71242224471875,
+   "params.mu": 0.0010565468129875605
+  },
+  {
+   "inflammation": 0.9629,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.5586672020762866,
+   "params.supp_secrete": 0.1167705069544358,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.38157123572128826,
+   "params.T_div": 21.01921712429482,
+   "params.mu": 0.0025389224139621153
+  },
+  {
+   "inflammation": 0.288,
+   "init.antigen0": 0.5352890782900824,
+   "params.chemo_secrete": 0.4283388690946621,
+   "params.supp_secrete": 0.2681657337594417,
+   "params.t_prime": 221.85509471691523,
+   "init.pdl1_0": 0.203781467608886,
+   "params.T_div": 15.44146000220095,
+   "params.mu": 0.0026342047535912925
+  },
+  {
+   "inflammation": 0.2144,
+   "init.antigen0": 0.3708801009983763,
+   "params.chemo_secrete": 0.5478383251427984,
+   "params.supp_secrete": 0.4040028655845925,
+   "params.t_prime": 234.5315677138777,
+   "init.pdl1_0": 0.4040353989068587,
+   "params.T_div": 15.525759771159242,
+   "params.mu": 0.0012965008455751912
+  },
+  {
+   "inflammation": 0.8848,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.779842238422568,
+   "params.supp_secrete": 0.11849072435771067,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.6191871725649437,
+   "params.T_div": 21.069462677150977,
+   "params.mu": 0.0010119705375599241
+  },
+  {
+   "inflammation": 0.5217,
+   "init.antigen0": 0.7886302874968933,
+   "params.chemo_secrete": 0.8726245051728292,
+   "params.supp_secrete": 0.3101650168085117,
+   "params.t_prime": 201.17389602376176,
+   "init.pdl1_0": 0.5875856711933007,
+   "params.T_div": 18.28689355775788,
+   "params.mu": 0.0025658751336313486
+  },
+  {
+   "inflammation": 0.9686,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 2.091348842371044,
+   "params.supp_secrete": 0.08967688382689291,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.14913511371860994,
+   "params.T_div": 18.97502249746851,
+   "params.mu": 0.0072638119219719565
+  },
+  {
+   "inflammation": 0.5794,
+   "init.antigen0": 0.6413478057760399,
+   "params.chemo_secrete": 0.7201057571708461,
+   "params.supp_secrete": 0.13783876213707896,
+   "params.t_prime": 198.57515351522426,
+   "init.pdl1_0": 0.45357091321107723,
+   "params.T_div": 20.619448619312422,
+   "params.mu": 0.0031414095498442595
+  },
+  {
+   "inflammation": 0.1981,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.27789030443170193,
+   "params.supp_secrete": 0.5150765220433445,
+   "params.t_prime": 198.38472494019345,
+   "init.pdl1_0": 0.5901763254612591,
+   "params.T_div": 15.945613854344527,
+   "params.mu": 0.0031055258678027694
+  },
+  {
+   "inflammation": 0.7337,
+   "init.antigen0": 0.7541066034550259,
+   "params.chemo_secrete": 1.350229031095301,
+   "params.supp_secrete": 0.0960969858427807,
+   "params.t_prime": 181.83743105904867,
+   "init.pdl1_0": 0.511996223927756,
+   "params.T_div": 18.91422655229037,
+   "params.mu": 0.0012492611590020916
+  },
+  {
+   "inflammation": 0.8179,
+   "init.antigen0": 0.8868060650241911,
+   "params.chemo_secrete": 2.4623998707285315,
+   "params.supp_secrete": 0.2296660923701244,
+   "params.t_prime": 174.22491391660697,
+   "init.pdl1_0": 0.6461672341707027,
+   "params.T_div": 15.309916279960273,
+   "params.mu": 0.0019962027255905094
+  },
+  {
+   "inflammation": 0.1925,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.4626228553330537,
+   "params.supp_secrete": 0.5868471097540052,
+   "params.t_prime": 229.70648406193575,
+   "init.pdl1_0": 0.39221756888882287,
+   "params.T_div": 18.66824286333966,
+   "params.mu": 0.004712536684408743
+  },
+  {
+   "inflammation": 0.4377,
+   "init.antigen0": 0.6091971700327248,
+   "params.chemo_secrete": 1.1225165668768737,
+   "params.supp_secrete": 0.14224605310958777,
+   "params.t_prime": 208.2425995009002,
+   "init.pdl1_0": 0.1698066229208638,
+   "params.T_div": 20.65746425187293,
+   "params.mu": 0.0019089501010474644
+  },
+  {
+   "inflammation": 0.7814,
+   "init.antigen0": 0.8156733912338143,
+   "params.chemo_secrete": 0.8262281650820334,
+   "params.supp_secrete": 0.11498046491695185,
+   "params.t_prime": 200.05130514346985,
+   "init.pdl1_0": 0.49705335897450664,
+   "params.T_div": 18.555086977712385,
+   "params.mu": 0.0014104869350222153
+  },
+  {
+   "inflammation": 0.1391,
+   "init.antigen0": 0.337798677051724,
+   "params.chemo_secrete": 0.28114408110316785,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 230.30344204935642,
+   "init.pdl1_0": 0.3788782087075738,
+   "params.T_div": 17.49556950539872,
+   "params.mu": 0.0033881476493955033
+  },
+  {
+   "inflammation": 0.2809,
+   "init.antigen0": 0.41661444991322094,
+   "params.chemo_secrete": 0.8602162666787944,
+   "params.supp_secrete": 0.3876490989628949,
+   "params.t_prime": 220.52057725191284,
+   "init.pdl1_0": 0.3427290600558739,
+   "params.T_div": 20.284820663275287,
+   "params.mu": 0.0023295379804561134
+  },
+  {
+   "inflammation": 0.8871,
+   "init.antigen0": 0.7708822726662365,
+   "params.chemo_secrete": 1.9716058832543206,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 176.8786780016284,
+   "init.pdl1_0": 0.18371402231697648,
+   "params.T_div": 18.0651672891805,
+   "params.mu": 0.0035001513015701113
+  },
+  {
+   "inflammation": 0.9356,
+   "init.antigen0": 0.8879360985098543,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.08426272550805877,
+   "params.t_prime": 171.32035210250655,
+   "init.pdl1_0": 0.6835948283798412,
+   "params.T_div": 19.870382639201203,
+   "params.mu": 0.0013072871124430317
+  },
+  {
+   "inflammation": 0.9058,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.1467073581591574,
+   "params.supp_secrete": 0.12205651696845729,
+   "params.t_prime": 180.50050509226392,
+   "init.pdl1_0": 0.11981468888746272,
+   "params.T_div": 21.427450687561418,
+   "params.mu": 0.003567305411532305
+  },
+  {
+   "inflammation": 0.0671,
+   "init.antigen0": 0.4167548781586395,
+   "params.chemo_secrete": 0.2647436545671317,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 229.3449418949182,
+   "init.pdl1_0": 0.5071714583104376,
+   "params.T_div": 21.980592836470386,
+   "params.mu": 0.0013851163720029216
+  },
+  {
+   "inflammation": 0.8129,
+   "init.antigen0": 0.7650867296348853,
+   "params.chemo_secrete": 2.1642357779420385,
+   "params.supp_secrete": 0.10846653049821209,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.25962510697836033,
+   "params.T_div": 18.17056789726789,
+   "params.mu": 0.007102553633569596
+  },
+  {
+   "inflammation": 0.9457,
+   "init.antigen0": 0.7959919940239222,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.11101380255789396,
+   "params.t_prime": 193.2624630631438,
+   "init.pdl1_0": 0.3689190737081215,
+   "params.T_div": 17.702832955748274,
+   "params.mu": 0.002459579684559809
+  },
+  {
+   "inflammation": 0.1398,
+   "init.antigen0": 0.4524678067462664,
+   "params.chemo_secrete": 0.35890785088808885,
+   "params.supp_secrete": 0.34570987648347756,
+   "params.t_prime": 225.34331532669273,
+   "init.pdl1_0": 0.5814012712855958,
+   "params.T_div": 16.610743137437453,
+   "params.mu": 0.0016259904508345178
+  },
+  {
+   "inflammation": 0.2779,
+   "init.antigen0": 0.4553572536419273,
+   "params.chemo_secrete": 0.5388288897972202,
+   "params.supp_secrete": 0.5960613972249115,
+   "params.t_prime": 202.34213884208543,
+   "init.pdl1_0": 0.4817809419675839,
+   "params.T_div": 16.305993509590692,
+   "params.mu": 0.001247690797655228
+  },
+  {
+   "inflammation": 0.6971,
+   "init.antigen0": 0.7443932520648815,
+   "params.chemo_secrete": 1.0814290285701589,
+   "params.supp_secrete": 0.1497535479487527,
+   "params.t_prime": 196.73110513631764,
+   "init.pdl1_0": 0.34259138834773506,
+   "params.T_div": 19.045708539991136,
+   "params.mu": 0.0016937906622770324
+  },
+  {
+   "inflammation": 0.3482,
+   "init.antigen0": 0.7770774023222556,
+   "params.chemo_secrete": 0.4079552767817896,
+   "params.supp_secrete": 0.38257123000909676,
+   "params.t_prime": 223.99875259905136,
+   "init.pdl1_0": 0.1480175654661275,
+   "params.T_div": 21.788072718985365,
+   "params.mu": 0.0015231794022513227
+  },
+  {
+   "inflammation": 0.2535,
+   "init.antigen0": 0.36938513513563603,
+   "params.chemo_secrete": 0.3285453496480936,
+   "params.supp_secrete": 0.47147615859745645,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.6943804914661988,
+   "params.T_div": 21.65047499033418,
+   "params.mu": 0.0010920580047598424
+  },
+  {
+   "inflammation": 0.5212,
+   "init.antigen0": 0.46580769698955327,
+   "params.chemo_secrete": 0.7679194387452049,
+   "params.supp_secrete": 0.17430837211945252,
+   "params.t_prime": 196.47139951507774,
+   "init.pdl1_0": 0.10257040936516909,
+   "params.T_div": 15.24665690858201,
+   "params.mu": 0.0031387094947790605
+  },
+  {
+   "inflammation": 0.0759,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.3706455926038612,
+   "params.t_prime": 232.15818429588498,
+   "init.pdl1_0": 0.6561522696479128,
+   "params.T_div": 18.046460407050837,
+   "params.mu": 0.0015311900732370902
+  },
+  {
+   "inflammation": 0.7085,
+   "init.antigen0": 0.745144502396258,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.11730910179977111,
+   "params.t_prime": 194.404110356399,
+   "init.pdl1_0": 0.4815551502430645,
+   "params.T_div": 15.652419399582923,
+   "params.mu": 0.0019374412128068904
+  },
+  {
+   "inflammation": 0.0279,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.6555583736550317,
+   "params.t_prime": 236.80584632630544,
+   "init.pdl1_0": 0.16026570655476807,
+   "params.T_div": 16.090341530236056,
+   "params.mu": 0.006536072331251865
+  },
+  {
+   "inflammation": 0.3355,
+   "init.antigen0": 0.6026644704163615,
+   "params.chemo_secrete": 1.2568520058322148,
+   "params.supp_secrete": 0.2629578494483214,
+   "params.t_prime": 213.1090237304284,
+   "init.pdl1_0": 0.42827968021615836,
+   "params.T_div": 19.325389893191165,
+   "params.mu": 0.0012321194071063424
+  },
+  {
+   "inflammation": 0.2603,
+   "init.antigen0": 0.5140691837509984,
+   "params.chemo_secrete": 0.6299328266568289,
+   "params.supp_secrete": 0.4588625245343561,
+   "params.t_prime": 217.93889212518334,
+   "init.pdl1_0": 0.4112911472942812,
+   "params.T_div": 15.105925237163355,
+   "params.mu": 0.006373778141421865
+  },
+  {
+   "inflammation": 0.0669,
+   "init.antigen0": 0.3413965874640866,
+   "params.chemo_secrete": 0.40933465610896314,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 237.79029601864693,
+   "init.pdl1_0": 0.3714424721799954,
+   "params.T_div": 16.239390443668864,
+   "params.mu": 0.001076170488413943
+  },
+  {
+   "inflammation": 0.8514,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 181.06781938664471,
+   "init.pdl1_0": 0.2868062559851544,
+   "params.T_div": 18.536080359828468,
+   "params.mu": 0.001017130326043475
+  },
+  {
+   "inflammation": 0.4427,
+   "init.antigen0": 0.45914439630782045,
+   "params.chemo_secrete": 1.113107943407058,
+   "params.supp_secrete": 0.27225622101459707,
+   "params.t_prime": 192.91231951443552,
+   "init.pdl1_0": 0.637988914532469,
+   "params.T_div": 17.217312508250593,
+   "params.mu": 0.0017914793538301782
+  },
+  {
+   "inflammation": 0.9391,
+   "init.antigen0": 0.913921707660615,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.10817900638683346,
+   "params.t_prime": 195.4285584994288,
+   "init.pdl1_0": 0.44749817741667985,
+   "params.T_div": 15.381450812356883,
+   "params.mu": 0.002895407374637436
+  },
+  {
+   "inflammation": 0.5041,
+   "init.antigen0": 0.7287067644564945,
+   "params.chemo_secrete": 0.7378447364582615,
+   "params.supp_secrete": 0.295162823101505,
+   "params.t_prime": 205.74081437517611,
+   "init.pdl1_0": 0.6004158827039405,
+   "params.T_div": 19.366268165933477,
+   "params.mu": 0.0045614432987191615
+  },
+  {
+   "inflammation": 0.5761,
+   "init.antigen0": 0.5671154573186254,
+   "params.chemo_secrete": 1.6733495718281532,
+   "params.supp_secrete": 0.20707949263269937,
+   "params.t_prime": 212.56632760458228,
+   "init.pdl1_0": 0.21660376945377033,
+   "params.T_div": 18.29764035883603,
+   "params.mu": 0.007596840946954515
+  },
+  {
+   "inflammation": 0.539,
+   "init.antigen0": 0.6899895813968429,
+   "params.chemo_secrete": 1.2452352568935163,
+   "params.supp_secrete": 0.26816890804969135,
+   "params.t_prime": 197.35502864711037,
+   "init.pdl1_0": 0.2515922359007259,
+   "params.T_div": 15.128352965482893,
+   "params.mu": 0.003074186634032406
+  },
+  {
+   "inflammation": 0.3815,
+   "init.antigen0": 0.5508711414447258,
+   "params.chemo_secrete": 0.522496679763016,
+   "params.supp_secrete": 0.3515034943126899,
+   "params.t_prime": 200.50957212504642,
+   "init.pdl1_0": 0.6439912143414949,
+   "params.T_div": 21.720570185853155,
+   "params.mu": 0.002787517711431399
+  },
+  {
+   "inflammation": 0.4654,
+   "init.antigen0": 0.8239149974059206,
+   "params.chemo_secrete": 0.5842280569200885,
+   "params.supp_secrete": 0.19609546116017276,
+   "params.t_prime": 209.9278658421487,
+   "init.pdl1_0": 0.5319788767143852,
+   "params.T_div": 17.338079392780823,
+   "params.mu": 0.003501092099653368
+  },
+  {
+   "inflammation": 0.9259,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 174.10283181150322,
+   "init.pdl1_0": 0.3101652742748543,
+   "params.T_div": 15.485884162787869,
+   "params.mu": 0.0017113514790103993
+  },
+  {
+   "inflammation": 0.6231,
+   "init.antigen0": 0.4847380843287724,
+   "params.chemo_secrete": 1.4894108442630238,
+   "params.supp_secrete": 0.2536359604348292,
+   "params.t_prime": 184.78041388867348,
+   "init.pdl1_0": 0.6335447304606943,
+   "params.T_div": 20.646275979818846,
+   "params.mu": 0.0014477976037577589
+  },
+  {
+   "inflammation": 0.9702,
+   "init.antigen0": 0.8416064998943853,
+   "params.chemo_secrete": 1.5531196637346232,
+   "params.supp_secrete": 0.08609484667779553,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.2202551118013483,
+   "params.T_div": 18.636278594226283,
+   "params.mu": 0.0018300203429557251
+  },
+  {
+   "inflammation": 0.1259,
+   "init.antigen0": 0.3727268338345216,
+   "params.chemo_secrete": 0.42328693641494675,
+   "params.supp_secrete": 0.37754195540424634,
+   "params.t_prime": 234.62408107344197,
+   "init.pdl1_0": 0.10795662439319612,
+   "params.T_div": 16.845428933596377,
+   "params.mu": 0.0013225451489173635
+  },
+  {
+   "inflammation": 0.1886,
+   "init.antigen0": 0.5228378334586842,
+   "params.chemo_secrete": 0.344100286645878,
+   "params.supp_secrete": 0.4000060071305479,
+   "params.t_prime": 235.33399383023388,
+   "init.pdl1_0": 0.4987532675213604,
+   "params.T_div": 17.026571532845004,
+   "params.mu": 0.002293324704136198
+  },
+  {
+   "inflammation": 0.4634,
+   "init.antigen0": 0.6373955224685304,
+   "params.chemo_secrete": 1.5335290438312836,
+   "params.supp_secrete": 0.18751274588343303,
+   "params.t_prime": 213.78675700879626,
+   "init.pdl1_0": 0.6366557878842196,
+   "params.T_div": 17.758556451009625,
+   "params.mu": 0.002858949647507977
+  },
+  {
+   "inflammation": 0.8772,
+   "init.antigen0": 0.8422849421621881,
+   "params.chemo_secrete": 1.1268424813065214,
+   "params.supp_secrete": 0.11235905986061465,
+   "params.t_prime": 200.7962124020783,
+   "init.pdl1_0": 0.11746316318563557,
+   "params.T_div": 17.106103462845923,
+   "params.mu": 0.007344595845305472
+  },
+  {
+   "inflammation": 0.0151,
+   "init.antigen0": 0.33640447821987957,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.4554627562247049,
+   "params.T_div": 17.228250837353542,
+   "params.mu": 0.0012534886927289702
+  },
+  {
+   "inflammation": 0.811,
+   "init.antigen0": 0.8906334549966402,
+   "params.chemo_secrete": 1.124791989556196,
+   "params.supp_secrete": 0.1093716704928469,
+   "params.t_prime": 185.06428758426802,
+   "init.pdl1_0": 0.4777143638224075,
+   "params.T_div": 17.99804631137569,
+   "params.mu": 0.00602762708160088
+  },
+  {
+   "inflammation": 0.39,
+   "init.antigen0": 0.5656545073848932,
+   "params.chemo_secrete": 0.45846233385916585,
+   "params.supp_secrete": 0.24845373780253874,
+   "params.t_prime": 214.5743124115632,
+   "init.pdl1_0": 0.5387549931467528,
+   "params.T_div": 16.798865844681515,
+   "params.mu": 0.007865828145176966
+  },
+  {
+   "inflammation": 0.7199,
+   "init.antigen0": 0.7390387579164872,
+   "params.chemo_secrete": 2.0776443460591825,
+   "params.supp_secrete": 0.164614280073627,
+   "params.t_prime": 196.72021056329635,
+   "init.pdl1_0": 0.48377644757193816,
+   "params.T_div": 20.031876353313955,
+   "params.mu": 0.0029261831290115603
+  },
+  {
+   "inflammation": 0.8732,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.4479583843611554,
+   "params.supp_secrete": 0.13994012511956852,
+   "params.t_prime": 181.50077497641885,
+   "init.pdl1_0": 0.2897618804377535,
+   "params.T_div": 19.86689890841059,
+   "params.mu": 0.0023425158512195227
+  },
+  {
+   "inflammation": 0.9354,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 2.2229010094981434,
+   "params.supp_secrete": 0.1323921684717006,
+   "params.t_prime": 189.38670660752848,
+   "init.pdl1_0": 0.14431208424503608,
+   "params.T_div": 18.479215731699796,
+   "params.mu": 0.0011083517553477033
+  },
+  {
+   "inflammation": 0.5489,
+   "init.antigen0": 0.7037071125760718,
+   "params.chemo_secrete": 1.9621630713075975,
+   "params.supp_secrete": 0.1453081370560811,
+   "params.t_prime": 212.91190150755625,
+   "init.pdl1_0": 0.5934171887825982,
+   "params.T_div": 21.555756384393092,
+   "params.mu": 0.0019814742915095227
+  },
+  {
+   "inflammation": 0.5697,
+   "init.antigen0": 0.659603503965503,
+   "params.chemo_secrete": 0.5668978449366762,
+   "params.supp_secrete": 0.12607497758251812,
+   "params.t_prime": 224.96025295729424,
+   "init.pdl1_0": 0.6218966653714876,
+   "params.T_div": 19.567536377637946,
+   "params.mu": 0.0018425211588680667
+  },
+  {
+   "inflammation": 0.7782,
+   "init.antigen0": 0.8322708505225673,
+   "params.chemo_secrete": 1.5963855803291964,
+   "params.supp_secrete": 0.08941713527492465,
+   "params.t_prime": 207.07767450050093,
+   "init.pdl1_0": 0.5500073085108254,
+   "params.T_div": 18.144248117950568,
+   "params.mu": 0.001358853588139125
+  },
+  {
+   "inflammation": 0.5134,
+   "init.antigen0": 0.5448288142204167,
+   "params.chemo_secrete": 0.7051368014508149,
+   "params.supp_secrete": 0.17760106793189856,
+   "params.t_prime": 199.26294101108715,
+   "init.pdl1_0": 0.13540010046178072,
+   "params.T_div": 19.14648344407231,
+   "params.mu": 0.007732835353609271
+  },
+  {
+   "inflammation": 0.4598,
+   "init.antigen0": 0.6282933378869582,
+   "params.chemo_secrete": 1.9966122571721405,
+   "params.supp_secrete": 0.20007799900363782,
+   "params.t_prime": 204.50713552338667,
+   "init.pdl1_0": 0.572270746866003,
+   "params.T_div": 21.08467842024482,
+   "params.mu": 0.001126531491076397
+  },
+  {
+   "inflammation": 0.7155,
+   "init.antigen0": 0.8377192349681282,
+   "params.chemo_secrete": 1.2754640246732263,
+   "params.supp_secrete": 0.1711606038371895,
+   "params.t_prime": 201.465599662942,
+   "init.pdl1_0": 0.4767165499846243,
+   "params.T_div": 21.520097820424283,
+   "params.mu": 0.001026799981302582
+  },
+  {
+   "inflammation": 0.1934,
+   "init.antigen0": 0.46141268842966715,
+   "params.chemo_secrete": 0.48797626598471977,
+   "params.supp_secrete": 0.40979000337253557,
+   "params.t_prime": 225.4333315523443,
+   "init.pdl1_0": 0.5561115381174028,
+   "params.T_div": 19.585414665836723,
+   "params.mu": 0.0018271149940876944
+  },
+  {
+   "inflammation": 0.0871,
+   "init.antigen0": 0.48734612559521273,
+   "params.chemo_secrete": 0.3143915587980388,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 239.0103953650906,
+   "init.pdl1_0": 0.3640462287034911,
+   "params.T_div": 17.692284586367826,
+   "params.mu": 0.00335723803263668
+  },
+  {
+   "inflammation": 0.5871,
+   "init.antigen0": 0.6054225727856335,
+   "params.chemo_secrete": 0.4609849081489358,
+   "params.supp_secrete": 0.24849113637118941,
+   "params.t_prime": 219.41890410437844,
+   "init.pdl1_0": 0.6318343726294936,
+   "params.T_div": 19.94300764127818,
+   "params.mu": 0.0026622689363138903
+  },
+  {
+   "inflammation": 0.8146,
+   "init.antigen0": 0.7551480414130227,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.10783611074043606,
+   "params.t_prime": 181.30676264517524,
+   "init.pdl1_0": 0.27837940850043585,
+   "params.T_div": 20.931773813296974,
+   "params.mu": 0.0035509732273698055
+  },
+  {
+   "inflammation": 0.509,
+   "init.antigen0": 0.6654056501953927,
+   "params.chemo_secrete": 1.1145267441466953,
+   "params.supp_secrete": 0.28328873608710886,
+   "params.t_prime": 214.78909981511018,
+   "init.pdl1_0": 0.6261847564191915,
+   "params.T_div": 17.120780147145325,
+   "params.mu": 0.0013045918317600887
+  },
+  {
+   "inflammation": 0.8857,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.6442872408732863,
+   "params.supp_secrete": 0.10665826097439547,
+   "params.t_prime": 178.0059107634964,
+   "init.pdl1_0": 0.6492188690610022,
+   "params.T_div": 20.60650881702686,
+   "params.mu": 0.0013976728339011404
+  },
+  {
+   "inflammation": 0.4773,
+   "init.antigen0": 0.4502989388535519,
+   "params.chemo_secrete": 0.5796160422930637,
+   "params.supp_secrete": 0.2087585161772232,
+   "params.t_prime": 205.13883945400795,
+   "init.pdl1_0": 0.648617856117071,
+   "params.T_div": 17.791944719660847,
+   "params.mu": 0.0017232756861797452
+  },
+  {
+   "inflammation": 0.5559,
+   "init.antigen0": 0.6035008108704816,
+   "params.chemo_secrete": 0.9064679627321237,
+   "params.supp_secrete": 0.37874878804620676,
+   "params.t_prime": 212.40775629555264,
+   "init.pdl1_0": 0.15032258304784113,
+   "params.T_div": 19.983224404518737,
+   "params.mu": 0.0018396426923595276
+  },
+  {
+   "inflammation": 0.9002,
+   "init.antigen0": 0.8486108076542362,
+   "params.chemo_secrete": 1.7320613084772387,
+   "params.supp_secrete": 0.10133560161639697,
+   "params.t_prime": 175.24145733114642,
+   "init.pdl1_0": 0.33256325054892377,
+   "params.T_div": 21.737941291003033,
+   "params.mu": 0.004894718109456141
+  },
+  {
+   "inflammation": 0.0597,
+   "init.antigen0": 0.3,
+   "params.chemo_secrete": 0.31554831724554566,
+   "params.supp_secrete": 0.4993007359456352,
+   "params.t_prime": 226.01929342915653,
+   "init.pdl1_0": 0.6177972573255099,
+   "params.T_div": 20.891914720299514,
+   "params.mu": 0.002106741585573975
+  },
+  {
+   "inflammation": 0.099,
+   "init.antigen0": 0.4998808868816932,
+   "params.chemo_secrete": 0.30286118485729485,
+   "params.supp_secrete": 0.5975895173302882,
+   "params.t_prime": 223.9582932363477,
+   "init.pdl1_0": 0.4358713150772622,
+   "params.T_div": 18.652180255901772,
+   "params.mu": 0.007178288174118056
+  },
+  {
+   "inflammation": 0.284,
+   "init.antigen0": 0.31482839929855816,
+   "params.chemo_secrete": 0.36333893510819454,
+   "params.supp_secrete": 0.38056233719862526,
+   "params.t_prime": 209.95381929864408,
+   "init.pdl1_0": 0.21148595404388276,
+   "params.T_div": 15.062850615424985,
+   "params.mu": 0.006365305493732181
+  },
+  {
+   "inflammation": 0.5981,
+   "init.antigen0": 0.728004593776051,
+   "params.chemo_secrete": 1.007714275803594,
+   "params.supp_secrete": 0.1570567305377205,
+   "params.t_prime": 178.01749306451165,
+   "init.pdl1_0": 0.40259295783480353,
+   "params.T_div": 20.15437077096873,
+   "params.mu": 0.003923734558358405
+  },
+  {
+   "inflammation": 0.6166,
+   "init.antigen0": 0.5841027806460686,
+   "params.chemo_secrete": 1.8823836656269881,
+   "params.supp_secrete": 0.17068042365039032,
+   "params.t_prime": 212.01925274377191,
+   "init.pdl1_0": 0.4199342247545498,
+   "params.T_div": 15.35033888214915,
+   "params.mu": 0.007049924626729311
+  },
+  {
+   "inflammation": 0.1716,
+   "init.antigen0": 0.3786219206523185,
+   "params.chemo_secrete": 0.42575462671103564,
+   "params.supp_secrete": 0.39179178521443137,
+   "params.t_prime": 214.8794891820712,
+   "init.pdl1_0": 0.5418179649073562,
+   "params.T_div": 17.431578596604393,
+   "params.mu": 0.0011696029311582265
+  },
+  {
+   "inflammation": 0.7074,
+   "init.antigen0": 0.6105499254324225,
+   "params.chemo_secrete": 1.3808872258814473,
+   "params.supp_secrete": 0.13625717643883867,
+   "params.t_prime": 193.20459597970628,
+   "init.pdl1_0": 0.37597220019622535,
+   "params.T_div": 18.65845672601424,
+   "params.mu": 0.0035882457244959727
+  },
+  {
+   "inflammation": 0.9895,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.34787199361215815,
+   "params.T_div": 17.55957251584692,
+   "params.mu": 0.002789909422066334
+  },
+  {
+   "inflammation": 0.2812,
+   "init.antigen0": 0.38680881604296014,
+   "params.chemo_secrete": 0.5414369186541804,
+   "params.supp_secrete": 0.25808489095759796,
+   "params.t_prime": 224.99186487594812,
+   "init.pdl1_0": 0.6021649116784832,
+   "params.T_div": 20.935259080503894,
+   "params.mu": 0.0020443327160242974
+  },
+  {
+   "inflammation": 0.6191,
+   "init.antigen0": 0.7256158869717673,
+   "params.chemo_secrete": 1.3646297470636732,
+   "params.supp_secrete": 0.2298717697910424,
+   "params.t_prime": 186.88487128729955,
+   "init.pdl1_0": 0.49015913676178147,
+   "params.T_div": 21.718396113603063,
+   "params.mu": 0.0013341039315964648
+  },
+  {
+   "inflammation": 0.9654,
+   "init.antigen0": 0.8656999437482444,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.08890122943928894,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.2957432418617212,
+   "params.T_div": 19.956333554939583,
+   "params.mu": 0.0017318801488941753
+  },
+  {
+   "inflammation": 0.5087,
+   "init.antigen0": 0.7009895513045761,
+   "params.chemo_secrete": 1.2347812770947948,
+   "params.supp_secrete": 0.15378287915417685,
+   "params.t_prime": 199.82724032062694,
+   "init.pdl1_0": 0.585367776000489,
+   "params.T_div": 19.65965402087361,
+   "params.mu": 0.0019511096361941975
+  },
+  {
+   "inflammation": 0.6582,
+   "init.antigen0": 0.8641224203356221,
+   "params.chemo_secrete": 1.4995547193817464,
+   "params.supp_secrete": 0.11892980641575843,
+   "params.t_prime": 176.23041642360187,
+   "init.pdl1_0": 0.3681905598691777,
+   "params.T_div": 16.576108232921495,
+   "params.mu": 0.004524102361953536
+  },
+  {
+   "inflammation": 0.4641,
+   "init.antigen0": 0.7568647619201583,
+   "params.chemo_secrete": 0.5776231792673662,
+   "params.supp_secrete": 0.17132583283377198,
+   "params.t_prime": 200.25671322659872,
+   "init.pdl1_0": 0.47365681562463957,
+   "params.T_div": 21.452439767676843,
+   "params.mu": 0.006334647028945763
+  },
+  {
+   "inflammation": 0.0571,
+   "init.antigen0": 0.34545080242860593,
+   "params.chemo_secrete": 0.3075990948448437,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 236.23764656651488,
+   "init.pdl1_0": 0.2932470131276077,
+   "params.T_div": 18.41798610162437,
+   "params.mu": 0.0030138204598029903
+  },
+  {
+   "inflammation": 0.6945,
+   "init.antigen0": 0.7696502240293197,
+   "params.chemo_secrete": 1.9202898719395058,
+   "params.supp_secrete": 0.15813558873103728,
+   "params.t_prime": 181.64894771360534,
+   "init.pdl1_0": 0.3072323954195181,
+   "params.T_div": 19.25273273147493,
+   "params.mu": 0.0026001572956116325
+  },
+  {
+   "inflammation": 0.5628,
+   "init.antigen0": 0.6836077560731204,
+   "params.chemo_secrete": 0.38615186109734073,
+   "params.supp_secrete": 0.2641009929140929,
+   "params.t_prime": 197.09701300551325,
+   "init.pdl1_0": 0.14426245888695471,
+   "params.T_div": 19.598307730512367,
+   "params.mu": 0.006411068896989672
+  },
+  {
+   "inflammation": 0.3546,
+   "init.antigen0": 0.6700249823633666,
+   "params.chemo_secrete": 1.1834207950122582,
+   "params.supp_secrete": 0.32138598543774777,
+   "params.t_prime": 216.84237778144262,
+   "init.pdl1_0": 0.17347408979564685,
+   "params.T_div": 17.53309338649692,
+   "params.mu": 0.00279719216476356
+  },
+  {
+   "inflammation": 0.1179,
+   "init.antigen0": 0.4998284169575587,
+   "params.chemo_secrete": 0.410107485706369,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 217.0770935488181,
+   "init.pdl1_0": 0.3177024190064023,
+   "params.T_div": 20.535036359774075,
+   "params.mu": 0.001338876655740061
+  },
+  {
+   "inflammation": 0.5799,
+   "init.antigen0": 0.7175025422318702,
+   "params.chemo_secrete": 1.2200896322145187,
+   "params.supp_secrete": 0.2549258041628275,
+   "params.t_prime": 212.1714210102048,
+   "init.pdl1_0": 0.18039816035632789,
+   "params.T_div": 17.046850327978724,
+   "params.mu": 0.005496505321892521
+  },
+  {
+   "inflammation": 0.9924,
+   "init.antigen0": 0.8972930212580505,
+   "params.chemo_secrete": 1.4759217656596804,
+   "params.supp_secrete": 0.12607193693773708,
+   "params.t_prime": 186.20440280429426,
+   "init.pdl1_0": 0.48683932045622547,
+   "params.T_div": 16.548673621957608,
+   "params.mu": 0.002160363180799916
+  },
+  {
+   "inflammation": 0.6236,
+   "init.antigen0": 0.6390498271392095,
+   "params.chemo_secrete": 1.654243629252215,
+   "params.supp_secrete": 0.19423832617232836,
+   "params.t_prime": 198.63564203716896,
+   "init.pdl1_0": 0.5180361869995495,
+   "params.T_div": 18.104991626441418,
+   "params.mu": 0.005253196711776593
+  },
+  {
+   "inflammation": 0.2337,
+   "init.antigen0": 0.48460593425252824,
+   "params.chemo_secrete": 0.5006194682611232,
+   "params.supp_secrete": 0.6588952366292464,
+   "params.t_prime": 233.81912093184687,
+   "init.pdl1_0": 0.3417394607147286,
+   "params.T_div": 20.215300358771387,
+   "params.mu": 0.0014820116924688538
+  },
+  {
+   "inflammation": 0.09,
+   "init.antigen0": 0.41428248017279007,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.6373436546237699,
+   "params.t_prime": 229.0336907394901,
+   "init.pdl1_0": 0.667168234207799,
+   "params.T_div": 20.878336575732565,
+   "params.mu": 0.0038432624599680507
+  },
+  {
+   "inflammation": 0.1871,
+   "init.antigen0": 0.5756733001061413,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.19935546759941555,
+   "params.t_prime": 238.70533330552536,
+   "init.pdl1_0": 0.5980139189765291,
+   "params.T_div": 17.08490407085789,
+   "params.mu": 0.004048400624595486
+  },
+  {
+   "inflammation": 0.5173,
+   "init.antigen0": 0.5230061950885229,
+   "params.chemo_secrete": 1.1418921139507001,
+   "params.supp_secrete": 0.2876480476238663,
+   "params.t_prime": 229.99956994536444,
+   "init.pdl1_0": 0.3212304988588936,
+   "params.T_div": 17.950614243038057,
+   "params.mu": 0.005876689732492363
+  },
+  {
+   "inflammation": 0.6815,
+   "init.antigen0": 0.8860643728970989,
+   "params.chemo_secrete": 2.4591136696311597,
+   "params.supp_secrete": 0.09626057535289032,
+   "params.t_prime": 191.16015912447648,
+   "init.pdl1_0": 0.15551120934552592,
+   "params.T_div": 17.74953866053404,
+   "params.mu": 0.007215276567463156
+  },
+  {
+   "inflammation": 0.0859,
+   "init.antigen0": 0.3648122269533309,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.6129103619652515,
+   "params.t_prime": 234.9909356274963,
+   "init.pdl1_0": 0.3646273864782683,
+   "params.T_div": 17.47348054358981,
+   "params.mu": 0.0028623348796231072
+  },
+  {
+   "inflammation": 0.1947,
+   "init.antigen0": 0.3505611043325598,
+   "params.chemo_secrete": 0.3577398892839435,
+   "params.supp_secrete": 0.34121844678347607,
+   "params.t_prime": 239.38841764135057,
+   "init.pdl1_0": 0.2373211688448609,
+   "params.T_div": 21.578369824772505,
+   "params.mu": 0.0013339891988831411
+  },
+  {
+   "inflammation": 0.9658,
+   "init.antigen0": 0.8544413679061518,
+   "params.chemo_secrete": 2.9976391072495105,
+   "params.supp_secrete": 0.11537139675373555,
+   "params.t_prime": 182.8774383551012,
+   "init.pdl1_0": 0.1637218862927954,
+   "params.T_div": 15.72572746975873,
+   "params.mu": 0.0020668386185284473
+  },
+  {
+   "inflammation": 0.4071,
+   "init.antigen0": 0.49480788361008043,
+   "params.chemo_secrete": 0.8941961206268855,
+   "params.supp_secrete": 0.3227017375387234,
+   "params.t_prime": 202.0302143646427,
+   "init.pdl1_0": 0.19562231445414213,
+   "params.T_div": 15.274418052920943,
+   "params.mu": 0.00711745519164588
+  },
+  {
+   "inflammation": 0.3379,
+   "init.antigen0": 0.4801792443687356,
+   "params.chemo_secrete": 0.304730080999331,
+   "params.supp_secrete": 0.38839490734593346,
+   "params.t_prime": 231.03570426377522,
+   "init.pdl1_0": 0.10700556148890424,
+   "params.T_div": 20.006269336065188,
+   "params.mu": 0.0017053145404453756
+  },
+  {
+   "inflammation": 0.7806,
+   "init.antigen0": 0.6689007430883056,
+   "params.chemo_secrete": 1.284257827551293,
+   "params.supp_secrete": 0.17502385226297804,
+   "params.t_prime": 175.7376956995629,
+   "init.pdl1_0": 0.6940271038708672,
+   "params.T_div": 20.585108399217187,
+   "params.mu": 0.001154529930159401
+  },
+  {
+   "inflammation": 0.4948,
+   "init.antigen0": 0.47399593499637926,
+   "params.chemo_secrete": 1.4949722886679289,
+   "params.supp_secrete": 0.29628811399586014,
+   "params.t_prime": 234.40140729358322,
+   "init.pdl1_0": 0.6758367834289363,
+   "params.T_div": 20.214052882201038,
+   "params.mu": 0.005892613768042665
+  },
+  {
+   "inflammation": 0.6988,
+   "init.antigen0": 0.7333208310705837,
+   "params.chemo_secrete": 1.4744946444080151,
+   "params.supp_secrete": 0.2491104371259921,
+   "params.t_prime": 197.04492579449445,
+   "init.pdl1_0": 0.35286552256219295,
+   "params.T_div": 20.398307650354063,
+   "params.mu": 0.0011704881103740544
+  },
+  {
+   "inflammation": 0.2766,
+   "init.antigen0": 0.7088227478584702,
+   "params.chemo_secrete": 0.3806744748533793,
+   "params.supp_secrete": 0.3531167765633503,
+   "params.t_prime": 240.0,
+   "init.pdl1_0": 0.16315726207374007,
+   "params.T_div": 16.265270239634283,
+   "params.mu": 0.0019012401055085732
+  },
+  {
+   "inflammation": 0.2817,
+   "init.antigen0": 0.47707434982766256,
+   "params.chemo_secrete": 0.3410699445320609,
+   "params.supp_secrete": 0.42555333300585435,
+   "params.t_prime": 225.2722084754176,
+   "init.pdl1_0": 0.2785566292001706,
+   "params.T_div": 20.621190747815547,
+   "params.mu": 0.006835373776116551
+  },
+  {
+   "inflammation": 0.5949,
+   "init.antigen0": 0.5982504134913915,
+   "params.chemo_secrete": 1.218041492685221,
+   "params.supp_secrete": 0.19898404053069962,
+   "params.t_prime": 186.06087024503233,
+   "init.pdl1_0": 0.304498819300586,
+   "params.T_div": 16.33488662336535,
+   "params.mu": 0.0010058195608171998
+  },
+  {
+   "inflammation": 0.1375,
+   "init.antigen0": 0.3058283741059959,
+   "params.chemo_secrete": 0.2509148293407075,
+   "params.supp_secrete": 0.7,
+   "params.t_prime": 234.37171883380864,
+   "init.pdl1_0": 0.4967238188547528,
+   "params.T_div": 15.466695088104773,
+   "params.mu": 0.0023042863323620762
+  },
+  {
+   "inflammation": 0.6376,
+   "init.antigen0": 0.5956794801291959,
+   "params.chemo_secrete": 2.25050738094467,
+   "params.supp_secrete": 0.1488693159520553,
+   "params.t_prime": 174.77062172822187,
+   "init.pdl1_0": 0.3799005245630459,
+   "params.T_div": 20.021404310422213,
+   "params.mu": 0.003040865535514235
+  },
+  {
+   "inflammation": 0.0807,
+   "init.antigen0": 0.6162374247331939,
+   "params.chemo_secrete": 0.25,
+   "params.supp_secrete": 0.4007524717536577,
+   "params.t_prime": 215.8522949537148,
+   "init.pdl1_0": 0.348916271025613,
+   "params.T_div": 17.251882773494984,
+   "params.mu": 0.0021252897048192458
+  },
+  {
+   "inflammation": 0.8169,
+   "init.antigen0": 0.8716743032320631,
+   "params.chemo_secrete": 1.3669781741742144,
+   "params.supp_secrete": 0.14902454018919398,
+   "params.t_prime": 188.00500149700753,
+   "init.pdl1_0": 0.3633336633179689,
+   "params.T_div": 16.871220920280752,
+   "params.mu": 0.0030886161073341374
+  },
+  {
+   "inflammation": 0.2216,
+   "init.antigen0": 0.6416268456960885,
+   "params.chemo_secrete": 0.6739589828059831,
+   "params.supp_secrete": 0.33987339442970943,
+   "params.t_prime": 228.00595987735588,
+   "init.pdl1_0": 0.6326006529582013,
+   "params.T_div": 17.09070256830944,
+   "params.mu": 0.00391938374418145
+  },
+  {
+   "inflammation": 0.8582,
+   "init.antigen0": 0.9318308195898843,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.2014803894137037,
+   "params.t_prime": 168.0,
+   "init.pdl1_0": 0.3766936358576276,
+   "params.T_div": 16.8467240635194,
+   "params.mu": 0.002718667233042272
+  },
+  {
+   "inflammation": 0.3354,
+   "init.antigen0": 0.534297909363832,
+   "params.chemo_secrete": 1.006985452207874,
+   "params.supp_secrete": 0.3611693525630596,
+   "params.t_prime": 220.48766748762426,
+   "init.pdl1_0": 0.33019678620079196,
+   "params.T_div": 18.243004604482525,
+   "params.mu": 0.007305406262645056
+  },
+  {
+   "inflammation": 0.9417,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 1.6066145959981402,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 173.36240310114064,
+   "init.pdl1_0": 0.3235927680261221,
+   "params.T_div": 15.018783146158627,
+   "params.mu": 0.00565240835717251
+  },
+  {
+   "inflammation": 0.2761,
+   "init.antigen0": 0.6336565979627501,
+   "params.chemo_secrete": 0.323561445319348,
+   "params.supp_secrete": 0.5483211393272801,
+   "params.t_prime": 204.128339873784,
+   "init.pdl1_0": 0.10342400437387984,
+   "params.T_div": 16.610094526302383,
+   "params.mu": 0.006450485807496025
+  },
+  {
+   "inflammation": 0.8549,
+   "init.antigen0": 0.8490231588743606,
+   "params.chemo_secrete": 3.0000000000000004,
+   "params.supp_secrete": 0.07999999999999999,
+   "params.t_prime": 178.43907485453784,
+   "init.pdl1_0": 0.55643288992288,
+   "params.T_div": 18.590528606745792,
+   "params.mu": 0.0013977001554287378
+  },
+  {
+   "inflammation": 0.2158,
+   "init.antigen0": 0.4410163180882444,
+   "params.chemo_secrete": 0.27709020587441335,
+   "params.supp_secrete": 0.5141293081246913,
+   "params.t_prime": 216.3939226609829,
+   "init.pdl1_0": 0.2722479055341316,
+   "params.T_div": 17.690120266102827,
+   "params.mu": 0.001996029593326638
+  },
+  {
+   "inflammation": 0.3768,
+   "init.antigen0": 0.3771761328914204,
+   "params.chemo_secrete": 0.3872135502667361,
+   "params.supp_secrete": 0.2366197947060106,
+   "params.t_prime": 218.18973656927432,
+   "init.pdl1_0": 0.40791190077398676,
+   "params.T_div": 18.2085533243135,
+   "params.mu": 0.004407706562911854
+  },
+  {
+   "inflammation": 0.7521,
+   "init.antigen0": 0.95,
+   "params.chemo_secrete": 2.0929636081447924,
+   "params.supp_secrete": 0.1541972815268279,
+   "params.t_prime": 177.71694266842275,
+   "init.pdl1_0": 0.19427612184724188,
+   "params.T_div": 19.89477239353509,
+   "params.mu": 0.00169745514067701
+  }
+ ]
+}

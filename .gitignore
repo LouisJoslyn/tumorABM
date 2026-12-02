@@ -5,3 +5,4 @@ __pycache__/
 .claude/
 # raw simulation output (zarr snapshots, ~0.7 GB per run) - regenerate with run.py
 runs/
+studies/out/*/runs/

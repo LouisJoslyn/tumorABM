@@ -123,6 +123,21 @@ Results with the full v2 model (seeds 1–3 unless noted):
 Limitations: no T-cell exclusion by stroma, no explicit antigen-loss variants (only drift), and treatment efficacy is a
 fixed fraction. The outcome labels come from a simple rule on the tumor trajectory (`model/outcome.py`).
 
+## 5e. Parameter studies (`studies/`)
+
+* **LHS-PRCC** (`designs.LHS_PARAMS`): 400 untreated runs, one seed each, 16 parameters sampled uniformly (log-uniform for rates
+  spanning an order of magnitude) plus a dummy parameter that the model ignores. PRCC is computed on ranks, controlling for
+  all other parameters, at days 10/20/30/40 for log tumor burden, active T cells in the tumor, log cumulative kills and M2
+  macrophages. A parameter counts as significant when p < 0.01 and |PRCC| exceeds the dummy's.
+* **Virtual cohort** (`designs.cohort_patients`): a latent inflammation score z ~ U(0,1) sets antigenicity, chemokine,
+  suppressor and priming delay between cold and hot values (each with its own noise); PD-L1, cell-cycle time and mutation
+  rate are independent. Each patient runs untreated and with anti-PD-1 from day 14 using the same seed, so the arms are
+  identical before treatment. Response uses the 2D equivalent diameter √(live cells): CR = no cells at day 40,
+  PR ≤ −30%, PD ≥ +20% relative to day 14. Progression = diameter ≥ 1.2 × its nadir since day 14 (and ≥ 200 cells).
+  Day-14 features (T-cell density in tumor, exhausted fraction, effective PD-L1, antigenicity, M2 fraction, size, clones)
+  are scored by ROC AUC for CR + PR, with bootstrap 95% intervals.
+* Study runs record metrics every 2 h and skip snapshots (`sim.run(..., save_snapshots=False)`).
+
 ## 6. Outputs
 
 Per run (zarr, one folder per run + frozen copy of config):
@@ -151,6 +166,7 @@ tumor_abm/
   viz/        render.py (parallel frame renderer -> MP4 + poster; --stills for PNG checks)
   dashboard/  index.html · build.py (copies runs -> data/, writes data.js)
   runs/       <scenario>_s<seed>/  config.yaml · snap.zarr · kills.npy · timeseries.json · video*.mp4
+  studies/    designs.py (LHS + virtual cohort) · run_studies.py · analyze.py (PRCC, trial endpoints) · common.py
   run.py · batch.sh (parallel configs × seeds) · summarize.py · render_all.sh
 ```
 
