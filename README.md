@@ -45,4 +45,4 @@ python3 dashboard/serve.py                                        # open http://
 ```bash
 python dashboard/record_demo.py /tmp/frames   # timestamped screenshots + ffmpeg concat list
 ```
-Then convert the frames with ffmpeg (`palettegen` / `paletteuse`, 960 px wide, 10 fps).
+Then convert the frames with ffmpeg (`palettegen` / `paletteuse`, 960 px wide, 12 fps).

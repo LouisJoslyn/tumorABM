@@ -1,4 +1,4 @@
-"""Scripted walkthrough of the dashboard (Playwright + Chrome); captures timestamped screenshots.
+"""Scripted walkthrough of the dashboard (Playwright + Chrome); captures timestamped screenshots."""
 import asyncio
 import os
 import sys
@@ -64,13 +64,22 @@ async def main():
                 "[...document.querySelectorAll('video')].filter(v=>v.offsetParent).every(v=>v.readyState>=3)",
                 timeout=15000)
 
-        cap = asyncio.create_task(capture())
+        # Warm up before capturing: set speed, play briefly so the decoder and page are hot, then seek.
         await page.select_option("#speed", "3")
-        await page.wait_for_timeout(800)
-
-        await page.evaluate("document.querySelector('video').currentTime = 16")
-        # 1) hot seed 1: play
         await wait_ready()
+        await page.evaluate("document.querySelector('video').play()")
+        await page.wait_for_timeout(1500)
+        await page.evaluate("document.querySelector('video').pause()")
+        await page.evaluate("document.querySelector('video').currentTime = 16")
+        await wait_ready()
+        await page.evaluate("window.scrollTo(0, 0)")
+        await page.wait_for_timeout(1000)
+        for _ in range(3):  # throwaway screenshots warm up the capture path
+            await page.screenshot(type="jpeg", quality=90)
+
+        cap = asyncio.create_task(capture())
+        await page.wait_for_timeout(600)
+        # 1) hot seed 1: play
         await click("#play", 4500)
         # 2) switch to cold seed 1
         await click('[data-run="cold_s1"]', 400)
