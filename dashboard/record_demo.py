@@ -1,5 +1,8 @@
-"""Scripted walkthrough of the dashboard (Playwright + Chrome); captures timestamped screenshots."""
+"""Scripted walkthrough of the dashboard (Playwright + Chrome), recorded with Chrome's screencast.
+
+Writes JPEG frames plus OUT/list.txt (an ffmpeg concat list with each frame's real duration)."""
 import asyncio
+import base64
 import os
 import sys
 import time
@@ -8,7 +11,7 @@ from playwright.async_api import async_playwright
 
 OUT = sys.argv[1]
 URL = "http://localhost:8777/"
-W, H = 1440, 1160
+W, H = 1440, 1280  # tall enough that the play button and speed menu are on screen
 
 CURSOR_JS = """
 (() => {
@@ -36,24 +39,14 @@ async def main():
         await page.evaluate(CURSOR_JS)
         await page.mouse.move(700, 450)
 
-        frames = []
-        rec = {"on": True}
-
-        async def capture():
-            i = 0
-            while rec["on"]:
-                t = time.time()
-                path = os.path.join(OUT, f"f{i:05d}.jpg")
-                await page.screenshot(path=path, type="jpeg", quality=90)
-                frames.append((path, t))
-                i += 1
-
         async def glide(x, y, steps=12):
             await page.mouse.move(x, y, steps=steps)
             await page.wait_for_timeout(150)
 
         async def click(sel, pause=600):
             box = await page.locator(sel).first.bounding_box()
+            if box["y"] + box["height"] > H:  # an off-screen click silently does nothing
+                raise RuntimeError(f"{sel} is below the viewport (y={box['y']:.0f}); increase H")
             await glide(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
             await page.mouse.down()
             await page.mouse.up()
@@ -74,10 +67,19 @@ async def main():
         await wait_ready()
         await page.evaluate("window.scrollTo(0, 0)")
         await page.wait_for_timeout(1000)
-        for _ in range(3):  # throwaway screenshots warm up the capture path
-            await page.screenshot(type="jpeg", quality=90)
+        # Chrome's screencast pushes a frame whenever the page repaints (smoother than polling screenshots)
+        frames = []
+        cdp = await page.context.new_cdp_session(page)
 
-        cap = asyncio.create_task(capture())
+        def on_frame(ev):
+            path = os.path.join(OUT, f"f{len(frames):05d}.jpg")
+            with open(path, "wb") as f:
+                f.write(base64.b64decode(ev["data"]))
+            frames.append((path, ev["metadata"]["timestamp"]))
+            asyncio.ensure_future(cdp.send("Page.screencastFrameAck", {"sessionId": ev["sessionId"]}))
+
+        cdp.on("Page.screencastFrame", on_frame)
+        await cdp.send("Page.startScreencast", {"format": "jpeg", "quality": 92, "maxWidth": W, "maxHeight": H})
         await page.wait_for_timeout(600)
         # 1) hot seed 1: play
         await click("#play", 4500)
@@ -118,8 +120,8 @@ async def main():
         await page.wait_for_timeout(400)
         await click("#play", 5000)
 
-        rec["on"] = False
-        await cap
+        await page.wait_for_timeout(300)
+        await cdp.send("Page.stopScreencast")
         await b.close()
         with open(os.path.join(OUT, "list.txt"), "w") as f:
             for (pth, t), (_, t2) in zip(frames, frames[1:] + [(None, frames[-1][1] + 0.1)]):

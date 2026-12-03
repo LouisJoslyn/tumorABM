@@ -64,6 +64,6 @@ python3 dashboard/serve.py                                        # open http://
 `docs/dashboard_demo.gif` is recorded from the running dashboard with `dashboard/record_demo.py`
 (needs `pip install playwright` and Google Chrome; start `serve.py` first):
 ```bash
-python dashboard/record_demo.py /tmp/frames   # timestamped screenshots + ffmpeg concat list
+python dashboard/record_demo.py /tmp/frames   # Chrome screencast frames + ffmpeg concat list
+cd /tmp/frames && ffmpeg -f concat -i list.txt -t 34 -vf "fps=12,scale=960:-1:flags=lanczos,split[a][b];[a]palettegen=max_colors=160:stats_mode=diff[p];[b][p]paletteuse=dither=none:diff_mode=rectangle" demo.gif
 ```
-Then convert the frames with ffmpeg (`palettegen` / `paletteuse`, 960 px wide, 12 fps).
